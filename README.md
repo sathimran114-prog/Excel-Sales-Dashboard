@@ -49,3 +49,6 @@ This project was created as part of my learning journey in **Data Analytics** to
 ---
 
 **Thank you for visiting my project!**
+## 📷 Dashboard Preview
+
+![Excel Sales Dashboard](Dashboard%20Screenshot.png)
